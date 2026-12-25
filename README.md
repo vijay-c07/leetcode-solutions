@@ -77,7 +77,7 @@ Each folder contains:
 | Difficulty | Solved |
 |------------|-------:|
 | Easy | 14 |
-| Medium | 10 |
+| Medium | 11 |
 | Hard | 0 |
 | **Total** | **24** |
 
