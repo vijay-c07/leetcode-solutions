@@ -76,10 +76,10 @@ Each folder contains:
 
 | Difficulty | Solved |
 |------------|-------:|
-| Easy | 15 |
+| Easy | 16 |
 | Medium | 13 |
 | Hard | 0 |
-| **Total** | **28** |
+| **Total** | **29** |
 
 > The progress table will be updated as I solve more problems.
 
