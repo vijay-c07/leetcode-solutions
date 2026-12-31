@@ -1,4 +1,4 @@
-# 503.Next greater Element 2 
+# 2487.Remve Nodes From linked List
 
 **Language:** Java
 
