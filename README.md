@@ -77,9 +77,9 @@ Each folder contains:
 | Difficulty | Solved |
 |------------|-------:|
 | Easy | 16 |
-| Medium | 16 |
+| Medium | 17 |
 | Hard | 0 |
-| **Total** | **32** |
+| **Total** | **33** |
 
 > The progress table will be updated as I solve more problems.
 
